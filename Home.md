@@ -1,13 +1,17 @@
 ##EC Producers  
-| Part        | Config           | EC  |
-| ------------- |:-------------:| -----:|
-| SPF-4      |   | +4 |
-| SPF-6      |        |   +6 |
-| SPF-8 |        |    +12 |
-| Power Module |        |    +1.5 |
-| Brumby MPU |        |    +0.75 |
-| Backseat MPU |        |    +0.75 |  
+| Part        | EC/sec  |
+| ------------- | -----:|
+| SPF-4 | 4 |
+| SPF-6 | 6 |
+| SPF-8 | 12 |
+| Power Module | +1.5 |
+| Brumby MPU | +0.75 |
+| Backseat MPU | +0.75 |  
 ##Consumers  
-| Part        | Config           | EC  |
+| Part        | Config           | EC/sec  |
 | ------------- |:-------------:| -----:|
-| SPF-4      |   | +4 |
+| MOBL      | Botany Lab  | 6 |
+| MOBL      | Greenhouse  | 6 |
+| MOLE      | MPL  | 5 |
+| MOLE      | Experiment Lab  | 5 |
+| DenEye      | ScopeTime  | 5 |
