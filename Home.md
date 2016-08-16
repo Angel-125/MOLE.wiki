@@ -13,6 +13,7 @@
 | MOBL      | Botany Lab  | 6 |
 | MOBL      | Greenhouse  | 6 |
 | Station Hub      | USI Recycler  | 1 |
+| MOH      | USI Recycler  | 1 |
 | MOLE      | MPL  | 5 |
 | MOLE      | Experiment Lab  | 5 |
 | DenEye      | ScopeTime  | 5 |
